@@ -2,6 +2,8 @@
 
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/tiny-blocks/id-number/blob/main/LICENSE)
 
+Documentation: [tiny-blocks.github.io/id-number](https://tiny-blocks.github.io/id-number/)
+
 * [Overview](#overview)
 * [Installation](#installation)
 * [How to use](#how-to-use)

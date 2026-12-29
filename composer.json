@@ -1,6 +1,6 @@
 {
     "name": "tiny-blocks/id-number",
-    "description": "Models identification numbers of people and companies from Brazil (CPF, CNPJ, RG, passport) and the United States (SSN, ITIN, EIN, passport) as immutable value objects for PHP.",
+    "description": "Immutable value objects for PHP that validate, format, and mask the identification numbers of people and companies, organized by issuing country.",
     "license": "MIT",
     "type": "library",
     "keywords": [

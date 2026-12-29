@@ -31,8 +31,9 @@
 
 ## Overview
 
-Immutable value objects for the identification numbers of people and companies in Brazil and the United States. Each
-type of number is a class, so a method can require a `Cpf` instead of a string, and an instance is always valid.
+Immutable value objects that validate, format, and mask the identification numbers of people and companies, organized by
+issuing country. Each type of number is a class, so a method can require a `Cpf` instead of a string, and an instance is
+always valid.
 
 The classes live in `TinyBlocks\IdNumber\Countries`, in the namespace of their country, named after its ISO 3166-1
 alpha-3 code. All of them implement `IdNumber`.

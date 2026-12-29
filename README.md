@@ -2,8 +2,6 @@
 
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/tiny-blocks/id-number/blob/main/LICENSE)
 
-Documentation: [tiny-blocks.github.io/id-number](https://tiny-blocks.github.io/id-number/)
-
 * [Overview](#overview)
 * [Installation](#installation)
 * [How to use](#how-to-use)
@@ -52,6 +50,8 @@ alpha-3 code. All of them implement `IdNumber`.
 | United States | `USA\Passport` | `USA_PASSPORT` | Natural person | A letter and 8 digits, or 9 digits    |
 
 Only a CPF and a CNPJ have a check digit that the library verifies, so a mistyped value of the others may be accepted.
+
+Documentation: [tiny-blocks.github.io/id-number](https://tiny-blocks.github.io/id-number/)
 
 ## Installation
 

@@ -351,6 +351,11 @@ IdNumberType::BRA_CPF->isLegalPerson(); # false
 Tells whether the numbers of this type are for natural persons. It is always the opposite of
 [IdNumberType::isLegalPerson](#idnumbertypeislegalperson).
 
+```php
+IdNumberType::BRA_CPF->isNaturalPerson(); # true
+IdNumberType::USA_EIN->isNaturalPerson(); # false
+```
+
 ## FAQ
 
 ### 01. Does a valid number prove that it was issued?
